@@ -3,7 +3,7 @@ package main
 import (
 	"log"
 
-	"example/greetings"
+	"example.com/greetings"
 )
 
 func main() {
